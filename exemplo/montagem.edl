@@ -1,0 +1,26 @@
+TITLE: ARA810
+FCM: NON-DROP FRAME
+
+* FROM CLIP NAME: abertura do porto (bruto.mp4)
+001  AX       V     C        00:00:12:00 00:00:16:00 00:00:00:00 00:00:04:00
+
+* FROM CLIP NAME: rede subindo (bruto.mp4)
+002  AX       V     C        00:00:40:00 00:00:42:15 00:00:04:00 00:00:06:15
+
+* FROM CLIP NAME: conversa no cais (bruto.mp4)
+003  AX       V     C        00:00:58:00 00:01:04:00 00:00:06:15 00:00:12:15
+
+* FROM CLIP NAME: close da mão (bruto.mp4)
+004  AX       V     C        00:01:11:00 00:01:12:15 00:00:12:15 00:00:14:00
+
+* FROM CLIP NAME: barco saindo (bruto.mp4)
+005  AX       V     C        00:01:30:00 00:01:33:00 00:00:14:00 00:00:17:00
+
+* FROM CLIP NAME: pôr do sol (bruto.mp4)
+006  AX       V     C        00:02:00:00 00:02:05:00 00:00:17:00 00:00:22:00
+
+* FROM CLIP NAME: gaivota (bruto.mp4)
+007  AX       V     C        00:02:11:00 00:02:13:00 00:00:22:00 00:00:24:00
+
+* FROM CLIP NAME: créditos sobre o mar (bruto.mp4)
+008  AX       V     C        00:02:30:00 00:02:34:00 00:00:24:00 00:00:28:00

@@ -1,0 +1,15 @@
+1
+00:00:01,000 --> 00:00:03,500
+O barco sai antes do sol nascer.
+
+2
+00:00:04,000 --> 00:00:06,000
+A rede volta cheia, e o cais inteiro comemora a pesca do dia.
+
+3
+00:00:06,500 --> 00:00:07,000
+Olha a gaivota!
+
+4
+00:00:07,500 --> 00:00:10,000
+Amanhã a gente volta.
