@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="420" viewBox="0 0 820 420">
+<rect width="820" height="420" fill="#191512"/>
+<text x="410.0" y="28" text-anchor="middle" font-family="monospace" font-size="17" fill="#e8dcc0">ARA 810 · curva de ritmo da montagem demo</text>
+<line x1="70.0" y1="46" x2="70.0" y2="374" stroke="#3a322a"/>
+<text x="70.0" y="392" text-anchor="middle" font-family="monospace" font-size="11" fill="#a89880">0s</text>
+<line x1="167.1" y1="46" x2="167.1" y2="374" stroke="#3a322a"/>
+<text x="167.1" y="392" text-anchor="middle" font-family="monospace" font-size="11" fill="#a89880">4s</text>
+<line x1="264.3" y1="46" x2="264.3" y2="374" stroke="#3a322a"/>
+<text x="264.3" y="392" text-anchor="middle" font-family="monospace" font-size="11" fill="#a89880">8s</text>
+<line x1="361.4" y1="46" x2="361.4" y2="374" stroke="#3a322a"/>
+<text x="361.4" y="392" text-anchor="middle" font-family="monospace" font-size="11" fill="#a89880">12s</text>
+<line x1="458.6" y1="46" x2="458.6" y2="374" stroke="#3a322a"/>
+<text x="458.6" y="392" text-anchor="middle" font-family="monospace" font-size="11" fill="#a89880">16s</text>
+<line x1="555.7" y1="46" x2="555.7" y2="374" stroke="#3a322a"/>
+<text x="555.7" y="392" text-anchor="middle" font-family="monospace" font-size="11" fill="#a89880">20s</text>
+<line x1="652.9" y1="46" x2="652.9" y2="374" stroke="#3a322a"/>
+<text x="652.9" y="392" text-anchor="middle" font-family="monospace" font-size="11" fill="#a89880">24s</text>
+<line x1="750.0" y1="46" x2="750.0" y2="374" stroke="#3a322a"/>
+<text x="750.0" y="392" text-anchor="middle" font-family="monospace" font-size="11" fill="#a89880">28s</text>
+<line x1="70" y1="214.6" x2="750" y2="214.6" stroke="#c8553d" stroke-dasharray="6 4"/>
+<text x="750" y="208.6" text-anchor="end" font-family="monospace" font-size="11" fill="#c8553d">média 3.5 s/plano</text>
+<polyline points="118.6,191.8 197.5,260.1 300.7,100.7 391.8,305.7 446.4,237.3 543.6,146.2 628.6,282.9 701.4,191.8" fill="none" stroke="#e0a458" stroke-width="2.5"/>
+<circle cx="118.6" cy="191.8" r="4.5" fill="#e8dcc0"/>
+<text x="118.6" y="181.8" text-anchor="middle" font-family="monospace" font-size="11" fill="#e8dcc0">4s</text>
+<circle cx="197.5" cy="260.1" r="4.5" fill="#e8dcc0"/>
+<text x="197.5" y="250.1" text-anchor="middle" font-family="monospace" font-size="11" fill="#e8dcc0">2.5s</text>
+<circle cx="300.7" cy="100.7" r="4.5" fill="#e8dcc0"/>
+<text x="300.7" y="90.7" text-anchor="middle" font-family="monospace" font-size="11" fill="#e8dcc0">6s</text>
+<circle cx="391.8" cy="305.7" r="4.5" fill="#e8dcc0"/>
+<text x="391.8" y="295.7" text-anchor="middle" font-family="monospace" font-size="11" fill="#e8dcc0">1.5s</text>
+<circle cx="446.4" cy="237.3" r="4.5" fill="#e8dcc0"/>
+<text x="446.4" y="227.3" text-anchor="middle" font-family="monospace" font-size="11" fill="#e8dcc0">3s</text>
+<circle cx="543.6" cy="146.2" r="4.5" fill="#e8dcc0"/>
+<text x="543.6" y="136.2" text-anchor="middle" font-family="monospace" font-size="11" fill="#e8dcc0">5s</text>
+<circle cx="628.6" cy="282.9" r="4.5" fill="#e8dcc0"/>
+<text x="628.6" y="272.9" text-anchor="middle" font-family="monospace" font-size="11" fill="#e8dcc0">2s</text>
+<circle cx="701.4" cy="191.8" r="4.5" fill="#e8dcc0"/>
+<text x="701.4" y="181.8" text-anchor="middle" font-family="monospace" font-size="11" fill="#e8dcc0">4s</text>
+<text x="410.0" y="412" text-anchor="middle" font-family="monospace" font-size="11" fill="#a89880">8 planos · 28 s · 15 cortes/min</text>
+</svg>
